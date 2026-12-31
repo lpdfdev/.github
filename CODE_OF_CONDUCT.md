@@ -1,7 +1,7 @@
 # Code of conduct
 
 This applies everywhere Lpdf is discussed on GitHub: issues, Discussions and
-comments in every lpdfio repository.
+comments in every lpdfdev repository.
 
 ## Expected
 
@@ -25,4 +25,4 @@ conversation, or block an account, at our discretion.
 ## Reporting
 
 Use GitHub's **Report content** on the comment, or email
-[support@lpdf.io](mailto:support@lpdf.io). Reports are handled privately.
+[support@lpdf.dev](mailto:support@lpdf.dev). Reports are handled privately.
