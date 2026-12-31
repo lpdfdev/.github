@@ -7,15 +7,15 @@ Please don't report a security problem in a public issue or discussion.
 Either:
 
 - **On GitHub:** open a
-  [private vulnerability report](https://github.com/lpdfio/lpdf/security/advisories/new)
-  on lpdfio/lpdf. Only Codesense can see it. Use it for a problem in any Lpdf
+  [private vulnerability report](https://github.com/lpdfdev/lpdf/security/advisories/new)
+  on lpdfdev/lpdf. Only Codesense can see it. Use it for a problem in any Lpdf
   repository.
-- **By email:** write to [support@lpdf.io](mailto:support@lpdf.io) with
+- **By email:** write to [support@lpdf.dev](mailto:support@lpdf.dev) with
   `SECURITY` at the start of the subject line.
 
 We aim to acknowledge a report within one business day, at any license tier,
 including Community. Business hours are on the
-[support page](https://lpdf.io/support).
+[support page](https://lpdf.dev/support).
 
 Include what you can of:
 
